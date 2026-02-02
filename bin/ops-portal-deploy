@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+set -e
+
+main() {
+    local stages=("$@")
+
+    for stage in "${stages[@]}"; do
+        echo ">>> Deploying '$stage'..."
+        ./scripts/cloud-deploy-terraform-run "ops-portal-$stage"
+        echo '********************************************************************************'
+    done
+}
+
+main "$@"

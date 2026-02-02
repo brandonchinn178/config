@@ -1,1 +1,3 @@
+Include /Users/bchinn/.colima/ssh_config
+
 Include ~/.ssh/config.d/*
