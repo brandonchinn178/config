@@ -66,6 +66,7 @@
           },
         },
       ],
+      "ctrl-o": "editor::GoToDefinition",
       "ctrl-down": [
         "editor::AddSelectionBelow",
         {
