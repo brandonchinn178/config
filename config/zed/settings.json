@@ -133,6 +133,8 @@
     "**/node_modules",
     "**/.vite",
     "**/.svelte-kit",
+    "**/build/_app",
+    "**/supabase/.temp",
   ],
   "title_bar": {
     "show_onboarding_banner": true,

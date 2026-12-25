@@ -22,7 +22,6 @@ repository hackage.haskell.org
   -- root-keys:
   -- key-threshold: 3
 
-nix: disable
 remote-repo-cache: /Users/bchinn/.cache/cabal/packages
 extra-prog-path: /Users/bchinn/.local/bin
 build-summary: /Users/bchinn/.cache/cabal/logs/build.log
